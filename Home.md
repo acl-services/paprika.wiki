@@ -4,9 +4,7 @@
 
 _Documentation for the paprika wiki pages are currently a work in progress. We will be periodically adding information here and will update this message once the documentation is more stable._
 
-## Table of Contents
-* Contributing guideline
-* Migrating components from acl-ui
+Want to learn more about our design system? Read more about it at [Starling Design System](https://design.wegalvanize.com).
 
 ## Are we missing something?
 Feel free to pop into the #paprika slack channel to ask
