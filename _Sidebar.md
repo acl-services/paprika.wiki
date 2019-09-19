@@ -5,6 +5,7 @@
 * Submitting an Issue
 * Submitting a Pull Request
 * Creating a new component
+* Testing
 
 ### Best Practices
 * Code styling / conventions
