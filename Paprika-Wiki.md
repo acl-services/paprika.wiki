@@ -1,0 +1,12 @@
+![](https://user-images.githubusercontent.com/10501940/52080175-07327400-254c-11e9-9748-7a00f93a13a8.png)
+
+**Welcome to the paprika wiki!**
+
+_Documentation for the paprika wiki pages are currently a work in progress. We will be periodically adding information here and will update this message once the documentation is more stable._
+
+## Table of Contents
+* Contributing guideline
+* Migrating components from acl-ui
+
+## Are we missing something?
+Feel free to pop into the #paprika slack channel to ask
