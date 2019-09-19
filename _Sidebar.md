@@ -1,6 +1,6 @@
 ## Paprika
 
-### Contributing Guidelines
+### [Contributing Guidelines](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines)
 * Getting Started
 * Submitting an Issue
 * Submitting a Pull Request
