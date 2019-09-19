@@ -7,7 +7,7 @@
 * Creating a new component
 
 ### Best Practices
-* Code conventions
+* Code styling / conventions
 * Accessibility
 
 ### Migration
