@@ -1,2 +1,15 @@
-**Migration**
+# Paprika
+
+## Contributing Guidelines
+* Getting Started
+* Submitting an Issue
+* Submitting a Pull Request
+* Creating a new component
+
+## Best Practices
+* Code conventions
+* Accessibility
+
+## Migration
 * [Migrating components from acl-ui](https://github.com/acl-services/paprika/wiki/Migrating-components-from-acl-ui)
+
