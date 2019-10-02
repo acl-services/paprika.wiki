@@ -9,7 +9,7 @@
 
 ### Best Practices
 * Code styling / conventions
-* [Accessibility](https://github.com/acl-services/paprika/wiki/Accessibility)
+* [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 
 ### Migration
 * [Migrating components from acl-ui](https://github.com/acl-services/paprika/wiki/Migrating-components-from-acl-ui)
