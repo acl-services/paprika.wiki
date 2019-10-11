@@ -8,12 +8,17 @@ We use [Prettier](https://github.com/prettier/prettier) with the following [conf
 
 ---
 
-### Markup
+## Markup
 Semantic markup should be used as much as possible. This helps with `a11y`, and can serve to better self-document the code.  
 
 For more information about best practices for coding with `a11y` in mind, it is highly recommended that you review the [Accessibility Guidelines for Developers](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3) from the Starling Design System.
 
 > Some components employ a non-semantic strategy as a way of being more resilient to global CSS that would otherwise apply to semantic elements. `<Button>` is an example of this, where we use a `<div>` instead of a `<button>` (by using `<RawButton>`). Consequently we must implement a lot of the native functionality of a `<button>` ourselves to ensure full keyboard support and `a11y`.
+
+### Anchors
+Since styling is implemented with the `styled-components` library, classes are typically not needed and best avoided. However, it is important to be able to target specific DOM elements for testing or styling overrides (by consumers of Paprika). We solve this with custom `data-pka-anchor` attributes.  The value for the attribute should be the `kebab-case` version of the component's `displayName`.  
+
+For example, the `ProgressAccordion` component has a `data-pka-anchor='progress-accordion'` attribute, and its 'Item' subcomponent (which has a `displayName` property of `'ProgressAccordion.Item'`) will have a `data-pka-anchor='progress-accordion.item'` attribute.
 
 ---
 
@@ -37,51 +42,47 @@ Storybook stories, and supporting components/styling are kept in the `stories` f
 
 The [Popover](https://github.com/acl-services/paprika/tree/master/packages/Popover) illustrates the desired file naming / folder structure.
  
-#### Functions
-Event handlers that perform an action in a component should be prefixed with `handle` and followed by the _event_ and finally the _object_.  An event handler that is passed as a prop is distinguished by an `on` prefix.  For example, compliant prop names for a callback may include `onClickButton` or `onPressEsc`, whereas the functions that actually do the work for these callbacks would be named `handleClickButton` and `handlePressEsc`.
+### Functions
+Event handlers that perform an action in a component should be prefixed with `handle` and followed by the _event_ and finally the _object_.  An event handler that is passed as a prop is distinguished by an `on` prefix.  For example, compliant prop names for a callback may include `onClickButton` or `onPressEsc`, whereas the functions that actually implement the work for these callbacks would be named `handleClickButton` and `handlePressEsc`.
 
-#### Prop Names
-Boolean props are quite common for components, and to group them they should be consistently named with an `is`, `has`, or `can` prefix.  Some common state examples include: `isOpen`, `isDisabled`, `isCollapsed`, `isSelected`, `isPending`, `isLoaded`.
+### Prop Names
+**Booleans** are very common props — to quickly identify and group them they should be consistently named with an `is`, `are`, `has`, `can`, or `should` prefix.  
 
-It is also common to have a `size` (or sometimes `width`) prop with a few limited choices.  A custom propType has been implemented for this purpose called `shirtSize`.  Example:
+Some examples of common state props include: `isOpen`, `isDisabled`, `isCollapsed`, `isSelected`, `isPending`, `isLoaded`.
+
+**Size** (or sometimes `width`) props with a few limited choices is also common.  A custom propType has been implemented for this purpose called `ShirtSizes`.  Example:
 ```js
-import { shirtSize } from "../helpers/customPropTypes";
+import { ShirtSizes } from "@paprika/helpers/lib/customPropTypes";
 ```
 And then in the `propTypes` as:
 ```js
-	size: shirtSize,
+size: PropTypes.oneOf(ShirtSizes.DEFAULT),
 ```
-In most cases, it is very convenient to be able to provide a `className` or other attributes (like `zIndex`, `onMouseOver`, etc) to a component and have it applied to the rendered DOM element.  Since there are typically other classes applied already, a `className` prop will have to be included in the `propTypes`.  The [`classnames` npm package](https://github.com/JedWatson/classnames) is recommended for it's flexibility + scaleability. 
 
-To pass the other props through, deconstruction of props can be utilized:
+In most cases, it is very convenient to be able to provide a `className` or other attributes (like `zIndex`, `onMouseOver`, etc) to a component and have it applied to the rendered DOM element. For this purpose, the deconstruction of props can be utilized:
 ```jsx
-const { children, className, isDisabled, size, ...moreProps } = this.props;
+const { children, className, isDisabled, size, ...moreProps } = props;
 ...
 <MyComponent {...moreProps} />
 ```
 It is also strongly encouraged that you document a component's props directly above their `propType` declaration in a format that [`react-docgen`](https://github.com/reactjs/react-docgen) can parse (example: `/** comment */`).
 
-It is required that default props are specified for all props that are not `isRequired`.  If an empty value is desired when not provided, usually `null` will suffice.
+It is required that default props are specified for all props that are not `isRequired`.  If an empty value is desired when not provided, typically `null` will suffice.
 
 ---
 
-### CSS Conventions
-Avoid CSS collisions by wrapping  your component styling rules in a namespace that includes the  `aclui-`  prefix.  For example, `aclui-button`.  
+## Styling Conventions
 
-As much as possible, please follow [BEM](http://getbem.com/naming/) naming conventions for class names.  The means `block__element--modifier`.  For example: `aclui-multiselect__item--fullwidth`.
+### Tokens
+Use [Design Tokens](https://design.wegalvanize.com/tokens) wherever possible, namely for colours and spacing, but there are many other uses as well. These tokens are for internal use, developing Paprika components, but also provided as a package for consumers (application developers) to implement features. Typically, consumers will use the Sass version of the tokens, while Paprika developers, using `styled-components`, will use the JS versions.  
 
-#### Tokens
-Use [Design Tokens](https://design.acl.com/page/Tokens) wherever possible, namely for colours and spacing, but there are many other uses as well. 
+There is a colour scale, so you will have access to colours like `color.blackLighten30` and `color.blueDarken10`, but there are also more semantic colour tokens for specific use cases that are preferred, if available (example, `border.color`). 
 
-There is a colour scale, so you will have access to colours like `$color--black-lighten-30` and `$color--blue-darken-10`, but there are also colours for specific use cases that are preferred if available (example, `$border--color`). 
+Designs will typically adhere to consistent spacing constraints where one `space` = 8px.  There are also variations for common use cases: `spaceSm` = 4px + `spaceLg` = 12px.  For multiples of 8px, it is acceptable (in Sass) to use `$space * n` where `n` is not greater than 5. In `styled-components`, this is more cumbersome, and a Styler function is provided to help with this common use case (see below). Situations where greater or in-between values are needed are considered special cases and a literal value is more appropriate than a token.
 
-Designs will typically adhere to consistent spacing constraints where one `$space` = 8px.  There are also variations for common use cases: `$space-sm` = 4px + `$space-lg` = 12px.  For multiples of 8px, it is acceptable to use `$space * n` where `n` is not greater than 5. Situations where greater or in-between values are needed are considered special cases and a literal value is more appropriate than a token.
+To consume the tokens in Paprika with `styled-components`, simply import them with `import tokens from "@paprika/tokens";`. To consume in a Sass file (as a Paprika consumer) you can import with `@import '~@paprika/tokens/lib/tokens.scss';`.
 
-#### Functions + Mixins
-There are many Sass functions + mixins provided in ACL UI in the `src/helpers/css` folder, however many are no longer necessary in the modern browsers we support and others have been carried over from Foundation, and their use is discouraged.
+### Stylers
+There are a number of generic helpers provided for helping with writing `styled-components`, most of which also have a Sass version provided for the convenience of Paprika consumers. 
 
-The `font-scale()` function is the most commonly used and allows us to maintain consistent [Typography](https://design.acl.com/page/Typography).  
-
-Another important mixin for accessibility is `is-visually-hidden()` which will hide an element on the screen, but it will still be available to assistive technologies.  
-
-Some other useful mixins include: `placeholders()` + `z()`.
+For scalability, in the package they are split into `includes`, for bundles of styling rules that can be inserted where needed, and `helpers`, which are functions that take an input and generate a value or styling rule/rules.  They can all be consumed together though in the same import, typically `import stylers from "@paprika/stylers";` for `styled-components` and `@import '~@paprika/stylers/lib/helpers.scss';` in a Sass context (usually for app developers).  
