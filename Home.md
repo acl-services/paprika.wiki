@@ -6,7 +6,10 @@ Paprika is the **React component library** for the generic UI components of the 
 
 ### Chapters
 
-- [Coding Conventions](Coding-Conventions])
+- [**Coding Conventions**](Coding-Conventions])
+  - [Naming](#naming) (props, files, etc)
+  - [Markup](#markup) (a11y, anchors, etc)
+  - [Styling](#styling) (tokens + stylers)
 - [Design Philosophy](Design-Philosophy)
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
