@@ -4,6 +4,8 @@ Paprika is the **React component library** for the generic UI components of the 
 
 ---
 
+## [Contributing Guidelines](Contributing-Guidelines)
+
 ### Chapters
 
 - [**Coding Conventions**](Coding-Conventions])
@@ -19,7 +21,7 @@ _Testing Best Practices, Getting Started Guide, Submitting Issues + Pull Request
 
 ---
 
-### Feedback
+## Feedback
 
 File a [Github Issue](https://github.com/acl-services/paprika/issues/new?assignees=&labels=Help+wanted+%E2%9D%93&template=help_wanted.md&title=)
 
