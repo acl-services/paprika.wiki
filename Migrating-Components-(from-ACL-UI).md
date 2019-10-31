@@ -1,4 +1,4 @@
-## Migration from ACL UI to Paprika
+## Migrating Components from ACL UI to Paprika
 
 #### Create a New Component
 - Create a new sub folder in packages for your new component.
