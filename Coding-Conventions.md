@@ -1,9 +1,9 @@
 The Paprika code base consists primarily of JavaScript — some vanilla JS, but mainly JSX with styling supported by the `styled-components` library.  We rely on Babel to transpile our code with `preset-env` to support all stable language features, which we encourage the use of, as well as select proposals (such as class properties, supported by `@babel/plugin-proposal-class-properties`).
 
 Sections —
-- [**Naming**](#naming)
-- [**Markup**](#markup)
-- [**Styling**](#styling)
+- [**Naming**](#naming) (props, files, etc)
+- [**Markup**](#markup) (a11y, anchors, etc)
+- [**Styling**](#styling) (tokens + stylers)
 
 <br>
 
