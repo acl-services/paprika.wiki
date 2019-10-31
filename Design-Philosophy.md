@@ -5,7 +5,7 @@ Ideally, we will minimize the complexity for the end-user (the application devel
 ## Controlled vs Uncontrolled
 We do not have a rule for components to always be controlled or uncontrolled — this decision will be made case-by-case based  the type of component and the most convenient and practical API we can achieve for the consumer. In some cases, the best choice will be to support both patterns, as a hybrid component, even though this will certainly increase the internal complexity of the component.
 
-## [Naming Conventions](Coding-Conventions#naming)
+## Naming Conventions [↗️](Coding-Conventions#naming)
 We try to follow consistent API patterns among our components to make it easier to consume, it allows knowledge about one component to be transferrable to many other components. It also makes design decisions easier for contributors.  Naming things is hard, and leveraging a naming decision for all components makes it easier — it's one less decision to make.
 
 _Please read the [Naming Conventions](Coding-Conventions#naming) for a complete reference._
