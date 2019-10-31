@@ -1,16 +1,15 @@
 ## Paprika
 
-### [Contributing Guidelines](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines)
-* Getting Started
-* Submitting an Issue
-* Submitting a Pull Request
-* Creating a new component
-* Testing
+### Contributing Guidelines
+- [Design Philosophy](Design-Philosophy)
+- Getting Started `WIP`
+- Submitting an Issue `WIP`
+- Submitting a Pull Request `WIP`
 
 ### Best Practices
-* Code styling / conventions
-* [Accessibility guidelines](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
+- [Coding Conventions](Coding-Conventions])
+- [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
+- Testing `WIP`
 
-### Migration
-* [Migrating components from acl-ui](https://github.com/acl-services/paprika/wiki/Migrating-components-from-acl-ui)
-
+### Guides
+- [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
