@@ -2,9 +2,12 @@
 
 ### Chapters
 
-- [Coding Conventions](Coding-Conventions])
-- [Design Philosophy](Design-Philosophy)
-- [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
+- [**Coding Conventions**](Coding-Conventions])
+  - [Markup](Coding-Conventions#markup)
+  - [Naming](Coding-Conventions#naming)
+  - [Markup](Coding-Conventions#markup)
+- [**Design Philosophy**](Design-Philosophy)
+- [**Migrating Components** (from ACL UI)](Migrating-Components-(from-ACL-UI))
 
 ### WIP
 
