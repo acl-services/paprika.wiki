@@ -3,7 +3,7 @@
 ### Chapters
 
 - [**Coding Conventions**](Coding-Conventions])
-  - [Naming](Coding-Conventions#naming)(props, files, etc)
+  - [Naming](Coding-Conventions#naming) (props, files, etc)
   - [Markup](Coding-Conventions#markup) (a11y, anchors, etc)
   - [Styling](Coding-Conventions#styling) (tokens + stylers)
 - [**Design Philosophy**](Design-Philosophy)
