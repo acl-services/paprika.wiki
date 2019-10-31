@@ -11,7 +11,8 @@ Paprika is the **React component library** for the generic UI components of the 
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 
-More chapters coming soon — Testing Best Practices, Getting Started Guide, Submitting Issues + Pull Requests
+More chapters coming soon!<br>
+_Testing Best Practices, Getting Started Guide, Submitting Issues + Pull Requests_
 
 ---
 
