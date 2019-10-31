@@ -1,3 +1,16 @@
-We are currently reviewing and updating our contributing guidelines.
+**Guidelines** for contributing to Paprika with the goal of crafting **usable**, **solid**, **clear** + **delightful** components. 
 
-Check out our [confluence page](https://aclgrc.atlassian.net/wiki/spaces/UX/pages/642908224/Paprika+for+authors) for upcoming details.
+### Chapters
+
+- [Coding Conventions](Coding-Conventions])
+- [Design Philosophy](Design-Philosophy)
+- [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
+
+### `WIP`
+
+- Accessibility
+- Testing
+- Getting Started
+- Submitting an Issue
+- Submitting a Pull Request
+
