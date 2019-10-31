@@ -3,17 +3,16 @@
 ### Chapters
 
 - [**Coding Conventions**](Coding-Conventions])
-  - [Markup](Coding-Conventions#markup)
-  - [Naming](Coding-Conventions#naming)
-  - [Markup](Coding-Conventions#markup)
+  - [Naming](Coding-Conventions#naming)(props, files, etc)
+  - [Markup](Coding-Conventions#markup) (a11y, anchors, etc)
+  - [Styling](Coding-Conventions#styling) (tokens + stylers)
 - [**Design Philosophy**](Design-Philosophy)
 - [**Migrating Components** (from ACL UI)](Migrating-Components-(from-ACL-UI))
 
 ### WIP
 
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
-- Testing
-- Getting Started
-- Submitting an Issue
-- Submitting a Pull Request
+- _Testing Best Practices_
+- _Getting Started_
+- _Submitting Issues + Pull Requests_
 
