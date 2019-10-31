@@ -6,7 +6,7 @@
 - [Design Philosophy](Design-Philosophy)
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
 
-### `WIP`
+### WIP
 
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - Testing
