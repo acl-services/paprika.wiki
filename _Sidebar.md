@@ -6,7 +6,7 @@
 - _Submitting a Pull Request_ `WIP`
 
 ### Best Practices
-- [**Coding Conventions**](Coding-Conventions])
+- [**Coding Conventions**](Coding-Conventions)
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - _Testing_ `WIP`
 
