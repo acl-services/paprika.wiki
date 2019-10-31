@@ -8,7 +8,7 @@
 
 ### `WIP`
 
-- Accessibility
+- [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - Testing
 - Getting Started
 - Submitting an Issue
