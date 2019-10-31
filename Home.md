@@ -2,6 +2,7 @@
 
 Paprika is the **React component library** for the generic UI components of the [**Starling Design System**](https://design.wegalvanize.com).
 
+---
 
 ### Chapters
 
@@ -12,6 +13,7 @@ Paprika is the **React component library** for the generic UI components of the 
 
 More chapters coming soon — Testing Best Practices, Getting Started Guide, Submitting Issues + Pull Requests
 
+---
 
 ### Feedback
 
