@@ -90,9 +90,9 @@ There is a colour scale, so you will have access to colours like `color.blackLig
 
 Designs will typically adhere to consistent spacing constraints where one `space` = 8px.  There are also variations for common use cases: `spaceSm` = 4px + `spaceLg` = 12px.  For multiples of 8px, it is acceptable (in Sass) to use `$space * n` where `n` is not greater than 5. In `styled-components`, this is more cumbersome, and a Styler function is provided to help with this common use case (see below). Situations where greater or in-between values are needed are considered special cases and a literal value is more appropriate than a token.
 
-To consume the tokens in Paprika with `styled-components`, simply import them with `import tokens from "@paprika/tokens";`. To consume in a Sass file (as a Paprika consumer) you can import with `@import '~@paprika/tokens/lib/tokens.scss';`.
+To consume the tokens in Paprika with `styled-components`, simply import them with `import tokens from "@paprika/tokens";`. To consume in a Sass file (as a Paprika consumer) you can import with `@import '@paprika/tokens/lib/tokens.scss';`.
 
 ### Stylers
 There are a number of generic helpers provided for helping with writing `styled-components`, most of which also have a Sass version provided for the convenience of Paprika consumers. 
 
-For scalability, in the package they are split into `includes`, for bundles of styling rules that can be inserted where needed, and `helpers`, which are functions that take an input and generate a value or styling rule/rules.  They can all be consumed together though in the same import, typically `import stylers from "@paprika/stylers";` for `styled-components` and `@import '~@paprika/stylers/lib/helpers.scss';` in a Sass context (usually for app developers).  
+For scalability, in the package they are split into `includes`, for bundles of styling rules that can be inserted where needed, and `helpers`, which are functions that take an input and generate a value or styling rule/rules.  They can all be consumed together though in the same import, typically `import stylers from "@paprika/stylers";` for `styled-components` and `@import '@paprika/stylers/lib/helpers.scss';` in a Sass context (usually for app developers).  
