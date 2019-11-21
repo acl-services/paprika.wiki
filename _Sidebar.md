@@ -12,4 +12,4 @@
 
 ### Guides
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
-- _Getting Started_ `WIP`
+- [Getting Started](https://github.com/acl-services/paprika/wiki/Getting-Started) ✨
