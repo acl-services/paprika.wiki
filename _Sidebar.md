@@ -11,5 +11,5 @@
 - _Testing_ `WIP`
 
 ### Guides
-- [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
 - [Getting Started](https://github.com/acl-services/paprika/wiki/Getting-Started) ✨
+- [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
