@@ -1,11 +1,12 @@
 **Guidelines** for contributing to Paprika with the goal of crafting **usable**, **solid**, **clear** + **delightful** components. 
 
 ### Chapters
-- [**Getting Started**](https://github.com/acl-services/paprika/wiki/Getting-Started)
+- [**Getting Started**](Getting-Started) ✨
 - [**Coding Conventions**](Coding-Conventions)
   - [Naming](Coding-Conventions#naming) (props, files, etc)
   - [Markup](Coding-Conventions#markup) (a11y, anchors, etc)
   - [Styling](Coding-Conventions#styling) (tokens + stylers)
+- [**Development Workflow**](Development-Workflow) ✨
 - [**Design Philosophy**](Design-Philosophy)
 - [**Migrating Components** (from ACL UI)](Migrating-Components-(from-ACL-UI))
 
@@ -13,5 +14,5 @@
 
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - _Testing Best Practices_
-- _Submitting Issues + Pull Requests_
+- _Submitting Issues_
 
