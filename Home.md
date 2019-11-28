@@ -19,7 +19,7 @@ Paprika is the **React component library** for the generic UI components of the 
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 
 More chapters coming soon!<br>
-_Testing Best Practices, Submitting Issues + Pull Requests_
+_Testing Best Practices, Submitting Issues_
 
 ---
 
