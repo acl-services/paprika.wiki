@@ -2,8 +2,8 @@
 
 ### Contributing Guidelines
 - [**Design Philosophy**](Design-Philosophy)
+- [**Development Workflow**](Development-Workflow) ✨
 - _Submitting an Issue_ `WIP`
-- _Submitting a Pull Request_ `WIP`
 
 ### Best Practices
 - [**Coding Conventions**](Coding-Conventions)
