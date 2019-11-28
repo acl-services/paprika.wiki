@@ -42,5 +42,5 @@ The typical development workflow will include:
 		- Build successfully on [Semaphore](https://acl.semaphoreci.com/projects/paprika).
 		- Pass on [Screener](https://screener.io/v2/dashboard/).
 		- Be tested in [Storybook](https://paprika.highbond.com/) by the reviewer.
-	- Please squash your commits when you merge to `master`.
+	- Once approved, if there are no conflicts, go ahead and merge to `master`.
 8. Hooray! 🙌 You've contributed to Paprika! 👏 🙇‍♂️
