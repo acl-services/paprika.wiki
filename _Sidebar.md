@@ -1,6 +1,6 @@
 ## Paprika
 
-### Start using Paprika
+### Using Paprika
 [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika)
 
 ### Contributing Guidelines
