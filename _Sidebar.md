@@ -1,5 +1,8 @@
 ## Paprika
 
+### Start using Paprika
+[Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika)
+
 ### Contributing Guidelines
 - [**Design Philosophy**](Design-Philosophy)
 - [**Development Workflow**](Development-Workflow) ✨
