@@ -48,24 +48,23 @@ After that you are all setup for starting using paprika components.
 - FormElement
 
 ## FAQ
-- Why are you using react?
+### Why are you using react?
 
 React was selected when creating `acl-ui-3` and so far has been a great option has worked really well. 
 
-- How do I contribute to paprika?
+### How do I contribute to paprika?
 
 You can read about that [here](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines)
 
-
-- How can I get help from the paprika team?
+### How can I get help from the paprika team?
 
 There are several way to do that you can add yourself to the slack #paprika channel if you are part of the Galvanize organization and asked any question regarding the project, also you could add a new feature request bug on Github via [creating an issue](https://github.com/acl-services/paprika/issues/new/choose).
 
-- How do I report a bug?
+### How do I report a bug?
 
 You can do it via Github by [creating an issue](https://github.com/acl-services/paprika/issues/new/choose)
 
-- When should I build new components in my app? 
+### When should I build new components in my app? 
 
 Building reusable components is not quite simple as might look like, creating something that “just” works is totally different than creating something that will be reusable in multiple features with different constrains and contexts.
 
