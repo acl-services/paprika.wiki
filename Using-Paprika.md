@@ -40,10 +40,7 @@ After that, you are all set up for starting using paprika components.
 ## Code Examples
 - [Button](https://codesandbox.io/s/paprikabutton-7u90x)
 - [Popover](https://codesandbox.io/s/paprikapopover-f3g4f)
-- Modals
- - Sidepanel
- - Modal
- - Takeover
+- [ListBox](https://codesandbox.io/s/paprikalistbox-lvqoh)
 - FormElement
 
 ## FAQ
