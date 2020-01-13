@@ -4,6 +4,12 @@ Paprika is the **React component library** for the generic UI components of the 
 
 ---
 ## [Using Paprika](https://github.com/acl-services/paprika/wiki/Using-Paprika)
+- [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started-with-paprika-components)
+- [Why did we create paprika?](https://github.com/acl-services/paprika/wiki/Using-Paprika#why-did-we-create-paprika-brief-introduction)
+- [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
+- [FAQ](https://github.com/acl-services/paprika/wiki/Using-Paprika#faq
+)
+
 ## [Contributing Guidelines](Contributing-Guidelines)
 
 ### Chapters
