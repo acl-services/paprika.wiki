@@ -29,13 +29,12 @@ you can read about our design philosophy when creating components [here](https:/
         - L10n component from paprika [@paprika/l10n](https://www.npmjs.com/package/@paprika/l10n) 
 
 In your app, you can add all these dependencies as:
-
+```sh
     yarn add react styled-components @paprika/l10n
-
+```
 After that, you are all set up for starting using paprika components.
 
-
-    You can visit npm for the full list and latest version for our components https://www.npmjs.com/org/paprika
+> You can visit npm for the full list and latest version for our components https://www.npmjs.com/org/paprika
 
 
 ## Code Examples
