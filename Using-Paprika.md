@@ -39,13 +39,14 @@ After that you are all setup for starting using paprika components.
 
 
 ## Code Examples
-    - [Button](https://codesandbox.io/s/paprikabutton-7u90x)
-    - [Popover](https://codesandbox.io/s/paprikapopover-f3g4f)
-    - Modals
-        - Sidepanel
-        - Modal
-        - Takeover
-    - FormElement
+- [Button](https://codesandbox.io/s/paprikabutton-7u90x)
+- [Popover](https://codesandbox.io/s/paprikapopover-f3g4f)
+- Modals
+ - Sidepanel
+ - Modal
+ - Takeover
+- FormElement
+
 ## FAQ
 - Why are you using react?
 
