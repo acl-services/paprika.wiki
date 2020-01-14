@@ -2,21 +2,21 @@
 
 ## Intention for this guide
 
-This guide doesn’t intend to teach you `react` or how to build an app or feature, neither to teach you how to contribute to paprika. Its intention is to help you to understand how to uses the `paprika react ui library` into your features or apps.  
+This guide doesn’t intend to teach you `react` or how to build an app or feature, neither to teach you how to contribute to Paprika. Its intention is to help you to understand how to uses the `paprika react ui library` into your features or apps.  
 
 
-## Why did we create paprika? (brief introduction)
+## Why did we create Paprika? (brief introduction)
 
-Before creating the [paprika](https://github.com/acl-services/paprika) library at Galvanize, there was `acl-ui-3` which was or first react library, this library worked well and is still on production, around eight application use it. 
+Before creating the [paprika](https://github.com/acl-services/paprika) library at Galvanize, there was `acl-ui-3` which was our first react library, this library worked well and is still on production, around eight application use it. 
 
 
-> if you are inside of Galvanize VPN you can see how **acl-ui-3** and paprika [has been evolving](http://sonar.highbond-s1.com/growth-graph) 
+> If you are on the Galvanize networks (or connected via VPN) you can see how **acl-ui-3** and Paprika [has been evolving](http://sonar.highbond-s1.com/growth-graph) 
 
-**acl-ui-3** is a good library, but it suffered from an api inconsistency, lack of accessibility and has a limit distribution model, these issues make it hard for us to escalate it into a `UI library` that can be consumed by a highly distributed team around the world. [more info](https://github.com/acl-services/paprika/blob/master/notes/notes.md)
+**acl-ui-3** is a good library, but it suffered from an API inconsistency, lack of accessibility and has a limit distribution model, these issues make it hard for us to escalate it into a `UI library` that can be consumed by a highly distributed team around the world. [more info](https://github.com/acl-services/paprika/blob/master/notes/notes.md)
 
-Our end goal with paprika is to be **usable,** **stable,** **clear**  and **delightful for our developers.** 
+Our end goal with Paprika is to be **usable,** **stable,** **clear**  and **delightful for our developers.** 
 
-you can read about our design philosophy when creating components [here](https://github.com/acl-services/paprika/wiki/Design-Philosophy).
+Uou can read about our design philosophy when creating components [here](https://github.com/acl-services/paprika/wiki/Design-Philosophy).
 
 
 ## Getting Started with Paprika Components
@@ -26,7 +26,7 @@ you can read about our design philosophy when creating components [here](https:/
     There are three dependencies for this library:
         - React, you need the one [with hook at least](https://reactjs.org/blog/2019/02/06/react-v16.8.0.html) [**v16.8.0**](https://reactjs.org/blog/2019/02/06/react-v16.8.0.html) 
         - Styled-component 
-        - L10n component from paprika [@paprika/l10n](https://www.npmjs.com/package/@paprika/l10n) 
+        - L10n component from Paprika [@paprika/l10n](https://www.npmjs.com/package/@paprika/l10n) 
 
 In your app, you can add all these dependencies as:
 ```sh
@@ -48,11 +48,11 @@ After that, you are all set up for starting using paprika components.
 
 React was selected when creating `acl-ui-3` and so far has been a great option has worked really well. 
 
-### How do I contribute to paprika?
+### How do I contribute to Paprika?
 
 You can read about that [here](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines)
 
-### How can I get help from the paprika team?
+### How can I get help from the Paprika team?
 
 There are several ways to do that you can add yourself to the slack #paprika channel if you are part of the Galvanize organization and asked any question regarding the project, also you could add a new feature request bug on Github via [creating an issue](https://github.com/acl-services/paprika/issues/new/choose).
 
