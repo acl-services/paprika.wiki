@@ -1,8 +1,10 @@
 ## Brief History
-The precursor to Paprika was another UI library created at Galvanize (previously ACL) called ACL UI. The original goal was to distribute CSS, HTML and JS components more easily. Version 3 (`acl‑ui‑3`) was the last iteration of this library and it was ACL's first React library.  It was very successful at helping developers speed up the delivery of features and improve consistency in the UI.  A relatively large number of components are still in production throughout our applications, and many were later migrated to or rewritten for Paprika. 
+Prior to Paprika UI library, we had created another UI library called ACL UI. ACL was our company previous name before we rebranded to Galvanize in early 2019. 
+
+The original goal of ACL UI was to distribute easily UI components, HTML, CSS and JS. Version 3 was the last iteration of ACL UI. It was our company's first large-scale approach to reusable component using React.  It was very successful at helping developers speed up the delivery of features. It improves UI's consistency. At present, a relatively large number of components are still in a number of applications, in production.
 
 ## Pain Points
-Unfortunately, ACL UI suffered from a number of issues that made it difficult to scale up for a larger, more globally distributed development team. That ultimately led us to the decision to reboot it as a new, spicier library.  
+While ACL UI was the pioneer, it also suffered from a number of issues. It was difficult to scale up for a larger, more globally distributed development team. Ultimately, it led us to the development of Paprika UI library, the same concept, but in a brand new, spicier library.
 
 ### Distribution and Versioning
 ACL UI used GitHub as a release mechanism. A CI process built and bundled our code into a new repository, where it would typically be consumed as an npm package in our applications. The drawback to this approach was that components were not versioned individually – the entire repository was included in each new version. This created a significant barrier to iterating on components and created a lot of headaches in consuming apps when ACL UI was updated – getting the latest version for one specific component with a required update meant accepting a lot of breaking changes to other components in active development.
