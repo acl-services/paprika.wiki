@@ -1,7 +1,7 @@
 ## Brief History
 Prior to Paprika UI library, we had created another UI library called ACL UI. ACL was our company previous name before we rebranded to Galvanize in early 2019. 
 
-The original goal of ACL UI was to distribute easily UI components, HTML, CSS and JS. Version 3 was the last iteration of ACL UI. It was our company's first large-scale approach to reusable component using React.  It was very successful at helping developers speed up the delivery of features. It improves UI's consistency. At present, a relatively large number of components are still in a number of applications, in production.
+The original goal of ACL UI was to easily distribute UI components, HTML, CSS and JS. Version 3 was the last iteration of ACL UI. It was our company's first large-scale approach to reusable component using React.  It was very successful at helping developers speed up the delivery of features. It improves UI's consistency. At present, a relatively large number of components are still in a number of applications, in production.
 
 ## Pain Points
 While ACL UI was the pioneer, it also suffered from a number of issues. It was difficult to scale up for a larger, more globally distributed development team. Ultimately, it led us to the development of Paprika UI library, the same concept, but in a brand new, spicier library.
