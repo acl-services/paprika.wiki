@@ -12,7 +12,7 @@ Before we developed the [paprika](https://github.com/acl-services/paprika) libra
 
 > If you are on the Galvanize networks (or connected via VPN) you can see how **acl-ui-3** and Paprika [has been evolving](http://sonar.highbond-s1.com/growth-graph) 
 
-**acl-ui-3** is a good library, but it is suffered from an API inconsistency, lack of accessibility and has a limited distribution model. These issues make it hard for us to scale it into a `UI library` that can be consumed by a highly distributed team around the world. [more info](https://github.com/acl-services/paprika/blob/master/notes/notes.md)
+**acl-ui-3** is a good library, but it is suffered from an API inconsistency, lack of accessibility and has a limited distribution model. These issues make it hard for us to scale it into a `UI library` that can be consumed by a highly distributed team around the world. [more info](https://github.com/acl-services/paprika/wiki/Motivation)
 
 Our goal with Paprika is to be **usable,** **stable,** **clear**  and **delightful for our developers.** 
 
