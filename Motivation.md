@@ -1,5 +1,5 @@
 ## Brief History
-The precursor to Paprika was another UI library created at Galvanize (previously ACL) called ACL UI. The original goal was to distribute CSS, HTML and JS components more easily. Version 3 (`acl-ui-3`) was the last iteration of this library and it was ACL's first React library.  It was very successful at helping developers speed up the delivery of features and improve consistency in the UI.  A relatively large number of components are still in production throughout our applications, and many were later migrated to or rewritten for Paprika. 
+The precursor to Paprika was another UI library created at Galvanize (previously ACL) called ACL UI. The original goal was to distribute CSS, HTML and JS components more easily. Version 3 (`acl‑ui‑3`) was the last iteration of this library and it was ACL's first React library.  It was very successful at helping developers speed up the delivery of features and improve consistency in the UI.  A relatively large number of components are still in production throughout our applications, and many were later migrated to or rewritten for Paprika. 
 
 ## Pain Points
 Unfortunately, ACL UI suffered from a number of issues that made it difficult to scale up for a larger, more globally distributed development team. That ultimately led us to the decision to reboot it as a new, spicier library.  
