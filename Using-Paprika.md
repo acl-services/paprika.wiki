@@ -1,66 +1,85 @@
-# Quick guideline for Paprika consumers
+## Intention
 
-## Intention for this guide
+The intention of this guide is to help developers understand how to effectively use the **Paprika React UI Library**
+in their features / applications. It is not intended to be a guide to learning React, or how to design and build features / applications.  It also does not include information about [contributing to Paprika](Contributing-Guidelines) — the target audience is consumers of the library.
 
-This guide doesn’t intend to teach you `react` or how to build an app or feature, nor to teach you how to contribute to Paprika. It is to help you to understand how to use the `paprika react ui library` in your features or apps.  
+We strive to offer a **delightful** developer experience (DX) to application developers with **clear** documentation, and easy-to-use components that are **stable** and **usable**.  You can learn more about our [Design Philosophy](https://github.com/acl-services/paprika/wiki/Design-Philosophy) in the Contributing section. 
 
+## Getting Started
 
-## Why did we create Paprika? (brief introduction)
+### Dependencies
 
-Before we developed the [paprika](https://github.com/acl-services/paprika) library, there was `acl-ui-3` which was our first React UI library, this library worked well and is still on production, around eight applications use it. 
-
-
-> If you are on the Galvanize networks (or connected via VPN) you can see how **acl-ui-3** and Paprika [has been evolving](http://sonar.highbond-s1.com/growth-graph) 
-
-**acl-ui-3** is a good library, but it is suffered from an API inconsistency, lack of accessibility and has a limited distribution model. These issues make it hard for us to scale it into a `UI library` that can be consumed by a highly distributed team around the world. [more info](https://github.com/acl-services/paprika/wiki/Motivation)
-
-Our goal with Paprika is to be **usable,** **stable,** **clear**  and **delightful for our developers.** 
-
-You can read about our design philosophy when creating components [here](https://github.com/acl-services/paprika/wiki/Design-Philosophy).
-
-
-## Getting Started with Paprika Components
-
-
-- What should I know before using a component?
-    There are three dependencies for this library:
-        - React, you need the one [with hook at least](https://reactjs.org/blog/2019/02/06/react-v16.8.0.html) [**v16.8.0**](https://reactjs.org/blog/2019/02/06/react-v16.8.0.html) 
-        - Styled-component 
-        - L10n component from Paprika [@paprika/l10n](https://www.npmjs.com/package/@paprika/l10n) 
+There are three peer dependencies for Paprika that you will need to include in your application.
+ - **React** [v16.8 or higher](https://reactjs.org/blog/2019/02/06/react-v16.8.0.html) (the one with hooks)
+ - **styled-components** [v4.4.1 or higher](https://github.com/styled-components/styled-components)  
+ - Paprika **L10n** component [@paprika/l10n](https://www.npmjs.com/package/@paprika/l10n) 
 
 In your app, you can add all these dependencies as:
 ```sh
-    yarn add react styled-components @paprika/l10n
+$ yarn add react styled-components @paprika/l10n
 ```
-After that, you are all set up for starting using paprika components.
+or
+```sh
+$ npm install react styled-components @paprika/l10n
+```
+
+### Adding a Component
+
+To install the `<Button>` component, for example:
+
+```sh
+$ yarn add @paprika/button
+```
+
+Then, to use the component in your project:
+
+```js
+import React from "react";
+import Button from "@paprika/button";
+
+export default () => <Button>Hello</Button>;
+```
 
 > You can visit npm for the full list and latest version for our components https://www.npmjs.com/org/paprika
 
-
 ## Code Examples
+
+The following [CodeSandbox](https://codesandbox.io/) examples provide a starting point for using Paprika components but can be tinkered with, copied or forked as you please. 
+
 - [Button](https://codesandbox.io/s/paprikabutton-7u90x)
 - [Popover](https://codesandbox.io/s/paprikapopover-f3g4f)
 - [ListBox](https://codesandbox.io/s/paprikalistbox-lvqoh)
-- FormElement
+- _FormElement_
 
 ## FAQ
-### Why do you use React?
 
-With Paprika, React is a natural transition from its predecessor, `acl-ui-3.` Prior to that there were several options, but we decided to go with React for the tools available, the support of its community, and its momentum at the time. So far React has worked really well for us. It has been a great option. 
+#### Why did you choose React?
 
-### How do I contribute to Paprika?
+React allows a natural transition from Paprika's predecessor, ACL UI, which implemented many React components that could be migrated more easily than re-writing them for a different framework.
 
-You can read about contribution to the library [here](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines)
+The decision to use React for ACL UI was made after weighing several options at the time (Web Components, Vue, etc). 
+The available tools for React, the strength of its community, and the momentum of its development led us to choose it over the other options at the time. 
 
-### How can I get help from the Paprika team?
+React has been a great option for us, and has been portable enough to work across legacy applications using Rails views, Angular, and Backbone. 
 
-There are several ways to get help. If you are a Galvanize employee, you can join #paprika Slack channel, and asked any questions regarding the project. You can create a feature request by [creating an issue](https://github.com/acl-services/paprika/issues/new/choose).
+#### How can I contribute to Paprika?
 
-### How do I report a bug?
+Please start by reading the [Contributing Guidelines](https://github.com/acl-services/paprika/wiki/Contributing-Guidelines) and our [Code of Conduct](https://github.com/acl-services/paprika/blob/master/CODE_OF_CONDUCT.md).
 
-You can do so via Github by [creating an issue](https://github.com/acl-services/paprika/issues/new/choose)
+If you're just getting started, check out the [Help Wanted](https://github.com/acl-services/paprika/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22) or [Good First Issues](https://github.com/acl-services/paprika/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22).
 
-### When should I build new components in my app? 
+#### How can I get help from the Paprika team?
+
+If you are a Galvanize employee, contractor, or partner then you can join our #paprika Slack channel where you are welcome to ask questions regarding the project. 
+
+External consumers or contributors can [make a feature request](https://github.com/acl-services/paprika/issues/new?assignees=&labels=Feature+request+%F0%9F%92%A1&template=feature_request.md),
+or open a pull request which will attract the attention of the core development team.
+
+#### How do I report a bug?
+
+You can do so via Github by [creating an issue](https://github.com/acl-services/paprika/issues/new/choose).
+
+#### When should I build new components in my app? 
 
 Building reusable components is not as simple as it appears. Creating something that “just” works is totally different from creating something that will be reusable, in multiple features with different constraints and contexts.
 
