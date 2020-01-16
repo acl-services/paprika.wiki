@@ -3,6 +3,9 @@ Prior to Paprika UI library, we had created another UI library called ACL UI. AC
 
 The original goal of ACL UI was to easily distribute UI components, HTML, CSS and JS. Version 3 was the last iteration of ACL UI. It was our company's first large-scale approach to reusable component using React.  It was very successful at helping developers speed up the delivery of features. It improves UI's consistency. At present, a relatively large number of components are still in a number of applications, in production.
 
+> See how ACL UI and Paprika have been growing and evolving by visiting the [Sonar Project](http://sonar.highbond-s1.com/).
+<br> **Note:** you must be connected to the Galvanize network locally or via VPN to view this site.
+
 ## Pain Points
 While ACL UI was the pioneer, it also suffered from a number of issues. It was difficult to scale up for a larger, more globally distributed development team. Ultimately, it led us to the development of Paprika UI library, the same concept, but in a brand new, spicier library.
 
