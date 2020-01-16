@@ -1,5 +1,3 @@
-## Contents
-
 - [Intention](#intention)
 - [Getting Started](#getting-started)
 - [Code Examples](#code-examples)
