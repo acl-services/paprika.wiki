@@ -1,4 +1,4 @@
-Our goal for Paprika is to create components that are **robust**, **accessible**, **clear** and **delightful**.  
+Our goal for Paprika is to create components that are **stable**, **usable**, **clear** and **delightful**.  
 
 Ideally, we will minimize the complexity for the end-user (the application developer who consumes Paprika components).  This means that we will favour absorbing complexity into a Paprika component, rather than exposing a more complex API.
 
