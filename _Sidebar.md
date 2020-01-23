@@ -3,7 +3,7 @@
 
 ### [Using Paprika](Using-Paprika) ✨
 - [Intention](https://github.com/acl-services/paprika/wiki/Using-Paprika#intention)
-- [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started-with-paprika-components)
+- [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
 - [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
 - [FAQ](https://github.com/acl-services/paprika/wiki/Using-Paprika#faq
 )
