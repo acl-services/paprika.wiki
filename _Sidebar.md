@@ -9,6 +9,7 @@
 )
 
 ### [Contributing Guidelines](Contributing-Guidelines)
+- [Getting Started](Getting-Started)
 - [Design Philosophy](Design-Philosophy)
 - [Development Workflow](Development-Workflow)
 - _Submitting an Issue_ `WIP`
@@ -19,5 +20,5 @@
 - _Testing_ `WIP`
 
 ### Guides
-- [Getting Started](Getting-Started)
+- [Getting Started Using Paprika](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
