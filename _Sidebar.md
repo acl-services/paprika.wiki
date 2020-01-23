@@ -1,14 +1,14 @@
-## Paprika
+## [Paprika Wiki](https://github.com/acl-services/paprika/wiki)
 - [Motivation](Motivation) ✨
 
-### Using Paprika ✨
+### [Using Paprika](Using-Paprika) ✨
 - [Intention](https://github.com/acl-services/paprika/wiki/Using-Paprika#intention)
 - [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started-with-paprika-components)
 - [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
 - [FAQ](https://github.com/acl-services/paprika/wiki/Using-Paprika#faq
 )
 
-### Contributing Guidelines
+### [Contributing Guidelines](Contributing-Guidelines)
 - [Design Philosophy](Design-Philosophy)
 - [Development Workflow](Development-Workflow)
 - _Submitting an Issue_ `WIP`
