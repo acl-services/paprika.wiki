@@ -1,17 +1,19 @@
-## Environment
+## Getting Started as a Contributor to Paprika
+
+### Environment
 
 Paprika depends on `Node v10.0.0+` and `Yarn v1.12.3+`. 
 
 `NPM` on its own will not be sufficient as we use `Lerna`, which makes use of [Yarn Workspaces](https://yarnpkg.com/lang/en/docs/workspaces/).
 
-## Clone 
+### Clone 
 
 First step is to clone the Paprika repository:
 ```sh
 $ git clone git@github.com:acl-services/paprika.git
 ```
 
-## Build
+### Build
 
 Next, install dependencies:
 ```sh
@@ -27,7 +29,7 @@ It will also be necessary to run this command if you are modifying two component
 
 More info about [Lerna's `bootstrap` command](https://github.com/lerna/lerna/blob/master/commands/bootstrap/README.md).
 
-## Run
+### Run
 
 Paprika is not an application, it is a library. To develop components, we use [Storybook for React](https://storybook.js.org/) which is deployed automatically from `master` to [paprika.highbond.com](https://paprika.highbond.com/).
 
