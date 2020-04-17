@@ -1,5 +1,3 @@
-# React SubComponent Pattern
-
 ## Context
 In paprika one of our signature patterns is the `SubComponent` one. This means you will use a component inside of a parent component to compose the Reusable UI pieces. 
 
@@ -8,13 +6,13 @@ This pattern has some benefits like:
 - You only have to import one component which will encapsulate all different variations in it.
 - It helps to split props across multiple components and makes your Components API cleaner.
 - It's easier to teach as you can split complex functionality inside SubComponents so when learning it you are not fully exposed from the first time to the full API.
-- Reduce the need to pass down props with shape of an object avoiding complex props in the component. 
+- Reduce the need to pass down props with the shape of an object avoiding complex props in the component. 
 
 ## How does this pattern look like:
 
-There are three main variation for this component:
+There are three main variations for this component:
 1. For wrap other components inside of a parent component
-2. For compose your parent component with different subComponents
+2. For composing your parent component with different subComponents
 3. To pass down props data via a SubComponent
 
 ### Button
@@ -64,12 +62,12 @@ Real example:
 ```
 Real example: [@paprika/data-grid](https://github.com/acl-services/paprika/tree/master/packages/DataGrid)
 
-## How to implemented the pattern
+## How to implement the pattern
 
-While implementing the subComponent pattern the first thing you have to decide which of the three previous option you are trying to accomplished, knowing that you can move into the process for extracting the children form the parent component.
+While implementing the subComponent pattern the first thing you have to decide which of the three previous options you are trying to accomplished, knowing that you can move into the process for extracting the children form the parent component.
 
-### Case 1 as wrapper for a subComponent
-In the case that you are exposing a subComponent which will behave similarly to the parent but it's their own component, you don't need to do anything special you only need to expose the subComponent as a property of the parent. Example:
+### Case 1 as a wrapper for a subComponent
+In the case that you are exposing a subComponent that will behave similarly to the parent but it's their own component, you don't need to do anything special you only need to expose the subComponent as a property of the parent. Example:
 
 ```js
 import React from "react";
@@ -159,9 +157,9 @@ export default function App() {
 [CodeSandBox Example](https://codesandbox.io/s/subcomponent-pattern-compose-btet3?file=/src/App.js:0-408)
 
 ### Case 3 as a helper to collect Props
-For this case the process of using Context will be not enough, we need a process that extract each of the SubComponent so we can access their props and then internally manipulate those to create our desire UI output. 
+For this case the process of using Context will be not enough, we need a process that extracts each of the SubComponent so we can access their props and then internally manipulate those to create our desire UI output. 
 
-To do that in our library we make use of the `displayName` property to detect the kind of the component that its contain under the Parent component. There are alternative ways for doing the same thing without using displayName but for us `displayName` has work just fine so far.
+To do that in our library we make use of the `displayName` property to detect the kind of the component which contains the Parent component. There are alternative ways for doing the same but for us `displayName` has worked just fine so far.
 
 To extract the SubComponent we have been using a helper function in our library:
 
