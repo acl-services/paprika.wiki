@@ -26,7 +26,7 @@ import Button from "@paprika/Button";
 <Button.Icon />
 <Button.Link />
 ```
-Real example: [@paprika/button](https://github.com/acl-services/paprika/tree/master/packages/Button
+Real example: [@paprika/button](https://github.com/acl-services/paprika/tree/master/packages/Button)
 
 ### ListBox
 **Case 2** Using it for compose a component
@@ -44,7 +44,7 @@ import ListBox from "@paprika/listbox";
   <ListBox.Option>c</ListBox.Option>
 <ListBox>
 ```
-Real example: 
+Real examples: 
 [@paprika/listbox](https://github.com/acl-services/paprika/tree/master/packages/ListBox)
 [@paprika/popover](https://github.com/acl-services/paprika/tree/master/packages/Popover)
 
