@@ -1,73 +1,30 @@
 ## Context
-In paprika one of our signature patterns is the `SubComponent` one. This means you will use a component inside of a parent component to compose the Reusable UI pieces. 
+In Paprika one of our signature patterns is the `SubComponent Pattern`. This is when you use a component inside of a parent component to compose reusable UI pieces. 
 
-This pattern has some benefits like:
-- Make it similar to use our components as you would use regular HTML.
-- You only have to import one component which will encapsulate all different variations in it.
-- It helps to split props across multiple components and makes your Components API cleaner.
-- It's easier to teach as you can split complex functionality inside SubComponents so when learning it you are not fully exposed from the first time to the full API.
-- Reduce the need to pass down props with the shape of an object avoiding complex props in the component. 
+This pattern has some benefits:
+- Makes using our components similar to how you would use regular HTML.
+- You only have to import one component which will include all of its variations.
+- It is easier to understand as you can split functionality across subcomponents.
+- Allows you to keep your APIs smaller, cleaner and simpler by splitting props across multiple components.
 
-## How does this pattern look like:
 
-There are three main variations for this component:
-1. For wrap other components inside of a parent component
-2. For composing your parent component with different subComponents
-3. To pass down props data via a SubComponent
+## What does this pattern look like?
 
-### Button
-**Case 1:** Using it as a wrapper for more components)
+There are three variations for this pattern:
+
+### 1. Wrapping other components inside of a parent component
 ```js
 import Button from "@paprika/Button";
-// Parent
-// <Button />
 
-// Exposing alternative components
-<Button.Icon />
-<Button.Link />
+...
+return (<Button.Icon />)
 ```
 Real example: [@paprika/button](https://github.com/acl-services/paprika/tree/master/packages/Button)
 
-### ListBox
-**Case 2** Using it for compose a component
 
-```js
-import ListBox from "@paprika/listbox";
-// Parent
-// <ListBox>
+#### How to implement
 
-// Composing
-<ListBox>
-  <ListBox.Filter />
-  <ListBox.Option>a</ListBox.Option>
-  <ListBox.Option>b</ListBox.Option>
-  <ListBox.Option>c</ListBox.Option>
-<ListBox>
-```
-Real examples: 
-[@paprika/listbox](https://github.com/acl-services/paprika/tree/master/packages/ListBox)
-[@paprika/popover](https://github.com/acl-services/paprika/tree/master/packages/Popover)
-
-### DataGrid
-**Case 3** Using it to pass down data via props
-```js
-// Parent
-// <DataGrid>
-
-<DataGrid>
-  <DataGrid.ColumnDefinition header={} cell={} />
-  <DataGrid.ColumnDefinition header={} cell={} />
-  <DataGrid.ColumnDefinition header={} cell={} />
-</DataGrid>
-```
-Real example: [@paprika/data-grid](https://github.com/acl-services/paprika/tree/master/packages/DataGrid)
-
-## How to implement the pattern
-
-While implementing the subComponent pattern the first thing you have to decide which of the three previous options you are trying to accomplished, knowing that you can move into the process for extracting the children form the parent component.
-
-### Case 1 as a wrapper for a subComponent
-In the case that you are exposing a subComponent that will behave similarly to the parent but it's their own component, you don't need to do anything special you only need to expose the subComponent as a property of the parent. Example:
+Exposing a subcomponent beneath its parent is fairly easy; simply add the subcomponent as a property of the parent. Example:
 
 ```js
 import React from "react";
@@ -92,14 +49,36 @@ export default App() {
   )
 }
 ```
-### Case 2 as a Composable Component
-In case you are using a SubComponent to be composable, the best approach it's to use a `Context` to communicate the Parent component and the SubComponent. This also will give a strong bonus of make it flexible and adaptable to other components
+
+
+
+### 2. Composing your parent component with different subcomponents
+```js
+import ListBox from "@paprika/listbox";
+
+...
+return (
+  <ListBox>
+    <ListBox.Filter />
+    <ListBox.Option>Cat</ListBox.Option>
+    <ListBox.Option>Dog</ListBox.Option>
+    <ListBox.Option>Hamster</ListBox.Option>
+  <ListBox>
+);
+```
+Real examples: 
+[@paprika/listbox](https://github.com/acl-services/paprika/tree/master/packages/ListBox)
+[@paprika/popover](https://github.com/acl-services/paprika/tree/master/packages/Popover)
+
+#### How to implement
+
+In case you are using a subcomponent to be composable, the best approach it's to use a `Context` to communicate the parent component and the subcomponent. This has the added benefit of making the subcomponent adaptable to be used in other components.
 
 ```js
 // Parent.js
 import React from "react";
 import SubComponent from "./SubComponent";
-// create a context and expor it
+// create a context and export it
 export const ContextParent = React.createContext(null);
 
 export default function Parent(props) {
@@ -156,12 +135,31 @@ export default function App() {
 ```
 [CodeSandBox Example](https://codesandbox.io/s/subcomponent-pattern-compose-btet3?file=/src/App.js:0-408)
 
-### Case 3 as a helper to collect Props
-For this case the process of using Context will be not enough, we need a process that extracts each of the SubComponent so we can access their props and then internally manipulate those to create our desire UI output. 
 
-To do that in our library we make use of the `displayName` property to detect the kind of the component which contains the Parent component. There are alternative ways for doing the same but for us `displayName` has worked just fine so far.
 
-To extract the SubComponent we have been using a helper function in our library:
+### 3. Passing down props data via a subcomponent
+
+```js
+import DataGrid from '@paprika/datagrid';
+
+...
+return (
+  <DataGrid>
+    <DataGrid.ColumnDefinition header={} cell={} />
+    <DataGrid.ColumnDefinition header={} cell={} />
+    <DataGrid.ColumnDefinition header={} cell={} />
+  </DataGrid>
+);
+```
+Real example: [@paprika/data-grid](https://github.com/acl-services/paprika/tree/master/packages/DataGrid)
+
+#### How to implement
+
+For this case using Context will be not enough. We need a process that extracts each of the subcomponents so we can access their props and then internally manipulate those to create our desired UI output. 
+
+To do that in our library we make use of the `displayName` property to detect the kind of the component which contains the parent component. There are alternative ways for doing the same but for us `displayName` has worked just fine so far.
+
+To extract the subcomponent we have been using a helper function in our library:
 
 [extractChildren.js](https://github.com/acl-services/paprika/blob/master/packages/helpers/src/extractChildren.js)
 
