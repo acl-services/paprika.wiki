@@ -251,3 +251,27 @@ export default function App() {
 
 ```
 [CodeSandBox Example](https://codesandbox.io/s/subcomponent-pattern-props-tcv2x?file=/src/App.js)
+
+### Caveats
+
+There are scenarios where it might be tempting to have a third subComponent or more `<Parent.SubComponent.Subcomponent />`. While this is possible, it might not be pleasing for the eyes of the developer that it's consuming it. 
+
+So instead, split the component into `<Parent />` and `<SubComponent.SubComponent />`.
+
+So the developing experience looks like:
+
+```js
+import Parent, { SubComponent } from "@paprika/parent";
+
+return (
+  <Parent>
+    <SubComponent.SubComponent />
+    <SubComponent.SubComponent />
+  </Parent>
+)
+
+```
+
+---
+
+The end 🌶
