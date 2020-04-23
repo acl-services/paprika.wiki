@@ -34,8 +34,8 @@ export default Parent(props) {
   return <React.Fragment>Something</React.Fragment>
 }
 
-// you can expose you SubComponent with whatever named you might like.
-Parent.SubComponent = SubComponent; // now it's expose
+// you can expose your SubComponent with whatever name you might like.
+Parent.SubComponent = SubComponent; // now it's exposed
 
 //App.js
 import Parent from "@paprika/parent";
