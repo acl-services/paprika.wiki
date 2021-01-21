@@ -10,7 +10,7 @@ Paprika is the **React component library** for the generic UI components of Galv
   - [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
   - [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
   - [FAQ](https://github.com/acl-services/paprika/wiki/Using-Paprika#faq)
-- [Releasing Paprika](Releasing-Paprika)
+- [Releases](Releases)
 
 #### Contributing
 - [Getting Started](Getting-Started)
