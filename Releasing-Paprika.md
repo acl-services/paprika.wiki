@@ -1,4 +1,4 @@
-# Releasing
+# Full Releases
 
 1. Look at all of the merged PRs since the last release, and figure out which packages have had MAJOR, MINOR or PATCH changes. (The last release will be the first PR [here](https://github.com/acl-services/paprika/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+base%3Amaster+merged%3A%3E2020-01-01+sort%3Aupdated-desc+) with the "Published" tag.
 2. `git checkout master`
@@ -9,6 +9,10 @@
 7. For each changed component, it will ask which version to use.  Bump the versions based on the findings from step 1 above.
     - if the component is brand new, set it to 1.0.0 (unless Lerna shows its current version as 1.0.0~alpha, in which case use `custom version` and set to `1.0.1`)
 8. In GitHub, add the `Published` tag to the latest merged PR.
+
+# Alpha Releases
+A script runs on semaphore four times per day (8am, 2pm, 8pm, 2am Pacific) that generates alpha releases.
+
 
 # Troubleshooting
 
