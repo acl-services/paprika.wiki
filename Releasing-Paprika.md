@@ -30,5 +30,5 @@ If there’s an error when releasing a certain component:
 
 
 # Notes
-
-paprika-env -> NPM_PUBLISH_TOKEN here https://acl.semaphoreci.com/secrets
+- Here is a video walkthrough that Nahum made: https://www.loom.com/share/14361d57a5214af49fe2675f9b0b5f5e
+- paprika-env -> NPM_PUBLISH_TOKEN here https://acl.semaphoreci.com/secrets
