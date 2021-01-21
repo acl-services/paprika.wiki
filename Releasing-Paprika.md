@@ -23,8 +23,8 @@ If `publish:stable` fails telling you that `No changes to publish`, but you have
 If there’s an error when releasing a certain component:
 1. stop the semaphore auto release: https://acl.semaphoreci.com/projects/paprika 
 2. look for tags that were created locally and don’t exist on GitHub, and delete them:
-    - can see latest 10 with: git for-each-ref --format="%(taggerdate): %(refname)" --sort=-taggerdate --count=10 refs/tags
-    - eg: git tag -d @paprika/dynamic-hyperlink-transformer@1.1.0
+    - can see latest 10 with: `git for-each-ref --format="%(taggerdate): %(refname)" --sort=-taggerdate --count=10 refs/tags`
+    - eg: `git tag -d @paprika/dynamic-hyperlink-transformer@1.1.0`
 3. fix whatever the issue was
 4. then try and do release again, which would release the ones that didn’t get released
 
