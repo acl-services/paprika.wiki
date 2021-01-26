@@ -1,6 +1,6 @@
 # Full Releases
 
-1. Look at all of the merged PRs since the last release, and figure out which packages have had MAJOR, MINOR or PATCH changes. (The last release will be the latest PR [here](https://github.com/acl-services/paprika/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+base%3Amaster+merged%3A%3E2020-01-01+sort%3Aupdated-desc+) with the "Published" tag.
+1. Look at all of the merged PRs since the last release, and figure out which packages have had MAJOR, MINOR or PATCH changes (the last release will be the latest PR [here](https://github.com/acl-services/paprika/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+base%3Amaster+merged%3A%3E2020-01-01+sort%3Aupdated-desc+) with the "Published" tag).
 2. `git checkout master`
 3. `git pull`
 4. `yarn` (if there are changes, make a new branch, get it merged)
