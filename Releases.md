@@ -20,7 +20,7 @@ A script runs on semaphore four times per day (8am, 2pm, 8pm, 2am Pacific) that 
 If `publish:stable` fails telling you that `No changes to publish`, but you have merged changes to master, the release script did not find any `alpha` versions, so thinks there is nothing to release.  You can force a release by running `yarn lerna publish`.
 
 ### Changes not staged for commit
-Sometimes Lerna changes a component's package.json (adding/modifying `gitHead`). It looks like it failed, but it actually did to the release -- check on npmjs.org and you'll see).  In these cases I've just ignored the change to package.json.
+Sometimes Lerna changes a component's package.json (adding/modifying `gitHead`). It looks like it failed, but it actually did the release -- check on npmjs.org and you'll see).  In these cases I've just ignored the change to package.json.
 
 ### Error
 If there’s an error when releasing a certain component:
