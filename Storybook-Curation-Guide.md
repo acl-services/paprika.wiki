@@ -17,8 +17,11 @@
     - Props should not be included in the knobs if it doesn't help the audience to understand how to use the component
   - It should include the `<CodeViewer>` Paprika storybook helper component
 
-- **Variations** story third (often)
-	- may compose other example stories
+- **Variations** story 
+  - There should _often_ be a Variations story that will display different visual permutations of the component at a glance
+  - It may compose other "Examples" stories if it makes maintenance simpler
+  - If it does _not_ use composition it may utilize the `<ExampleStory>` helper to include a "Source" link in the header
+  - It may be useful to reuse this story in `Backyard/Tests/Screener` for regression coverage with Screener
 
 - **Examples** stories - recipes, use cases, sample code, best practices, 
 	- Use <ExampleStory> component in `.stories.js` with `component` and `fileName` props to include a "source" link to GitHub
