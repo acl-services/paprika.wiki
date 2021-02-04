@@ -1,15 +1,22 @@
 ### Pattern for Component Stories
 
-- **Docs** page first (always) with README and a "story"
-	- README
-	- Usage examples with MDX
-	- `<Canvas>` if possible (no state)
-	- Explain most commonly used props and use cases
-	- Leave more complicated examples for Example stories
+- **Docs** page
+  - There should _always_ be a Docs page and it should always be first
+  - (always) with README and a "story"
+  - It should start with the imported content from the `README.md`
+  - It should then describe the basic usage of the component by telling a "story"
+  - It should embed concrete code examples by taking advantage of the MDX format
+  - The storybook `<Canvas isExpanded>` component can be used if possible, if state or other hooks are not needed
+  - These examples should clearly explain the most commonly used props and use cases
+  - More complicated examples should be saved for more complex "Examples" stories
 
-- **Showcase** story second (usually) 
-	- with knobs decorator
-	- `<CodeViewer>`
+- **Showcase** story 
+  - There should _usually_ be a Showcase story following the Docs page
+  - It should include the Storybook `knobs` decorator (or possibly `controls` in the future)
+    - Most props should be added as knobs – for some props it may make more sense to use a `select` knob with predefined options that demonstrate common use cases
+    - In some cases, `children` can be connected to a `select` knob, again to demonstrate common usage patterns
+    - Props should not be included in the knobs if it doesn't help the audience to understand how to use the component
+  - It should include the `<CodeViewer>` Paprika storybook helper component
 
 - **Variations** story third (often)
 	- may compose other example stories
