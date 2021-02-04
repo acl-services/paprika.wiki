@@ -2,7 +2,6 @@
 
 - **Docs** page
   - There should _always_ be a Docs page and it should always be first
-  - (always) with README and a "story"
   - It should start with the imported content from the `README.md`
   - It should then describe the basic usage of the component by telling a "story"
   - It should embed concrete code examples by taking advantage of the MDX format
