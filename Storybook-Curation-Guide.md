@@ -110,14 +110,16 @@ Construction Zone 🚧
 
 ### Common Helpers
 
-- `storybook/assets/storyParameters.js`
-	- The following can be imported and used directly or extended as story parameters for consistency
-		- `storyParameters
-		- `docsStoryParameters
-		- `showcaseStoryParameters
-		- `variationsStoryParameters
-		- `exampleStoryParameters
-		- `testStoryParameters
+**Story Parameters**<br>
+`storybook/assets/storyParameters.js`
+  - Using these shared story parameters allows consistent presentation of the storybook UI, like ensuring the addons panel is open when it is useful and closed when it is just in the way.
+  - There are named exports for various "types" of story – these may be extended after importing to customize in specific instances (sometimes moving the addon panel from the right to the bottom makes more sense, depending on the component being showcased.
+    - `storyParameters`
+    - `docsStoryParameters`
+    - `showcaseStoryParameters`
+    - `variationsStoryParameters`
+    - `exampleStoryParameters`
+    - `testStoryParameters`
 
 - `storybook/assets/common.styles.js`
 	- `<Story>`
