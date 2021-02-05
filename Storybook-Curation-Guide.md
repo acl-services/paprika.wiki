@@ -1,4 +1,14 @@
-### Pattern for Component Stories
+1. [Component Stories](#component-stories)
+2. [Component Categories](#component-categories)
+3. [File System](#file-system)
+4. [Common Helpers](#common-helpers)
+5. [Good Examples](#good-examples)
+
+---
+
+### Component Stories
+
+There is an established pattern now for component stories, with the goal of making it easier for the audience to learn where to find the information they are most interested in. The first level of stories under each component should include a limited number of consistent items to avoid being overwhelming. 
 
 - **Docs** page
   - There should _always_ be a Docs page and it should always be first
@@ -26,11 +36,13 @@
 - **Examples** stories
   - There should _usually_ be some Examples stories that can demonstrate more complex use cases than in the README or Docs page
   - They may also be used to illustrate best practices and offer helpful "recipes"
-  - Each Example story must be isolated in its own `js` file, in the `/stories/Examples` folder
-  - They must use the `<ExampleStory>` helper:
+  - Each Example story should always be isolated in its own `js` file, in the `/stories/Examples` folder
+  - Each Example story should contain all code needed to understand the example – if code is shared between Examples, it's usually best to include a copy in each unless that distracts the reader from the purpose of the example
+  - They should always use the `<ExampleStory>` helper:
     - Not in the individual `js` files, but in `*.examples.stories.js`
     - With `component` and `fileName` props required to include a "source" link to the GitHub source in the header
   - They should use `<StoryHeading>` and `common.styles` helpers where appropriate
+  - Each component will need a different collection of Examples to tell its story – there is room for creativity and experimentation when writing Example stories, but, in general, it's best to keep it simple
 
 - **Backyard** 
   - The Backyard folder is a catch-all for stories that the typical audience should not care about.
@@ -46,36 +58,49 @@
 
 ### Component Categories
 
-The information architecture of the main storybook navigation includes categories for all components.  This is specified in `storybook/storyTree.js` and new components need to be added to the data structure in that file.
+The information architecture of the main Storybook navigation includes categories for all components.  This is specified in `/.storybook/storyTree.js` and new components need to be added to the `storyTree` data structure in that file.
 
 In stories this can be used something like this:
-	`import { getStoryName } from  "storybook/storyTree";`
-	`const  storyName  =  getStoryName("Popover");`
+```js
+import { getStoryName } from "storybook/storyTree";
+const storyName = getStoryName("Popover");
+```
+
+And in cypress tests like this:
+```js
+import { getStoryUrlPrefix } from "storybook/storyTree";
+cy.visitStorybook(`${getStoryUrlPrefix("Popover")}--showcase`);
+```
 
 
 ### File System
 
-`Component.stories.js`
-	ShowcaseStory
-	VariationsStory
-`Component.stories.mdx`
-	Docs page
-`Component.examples.stories.js`
-	Examples folder
-	`export default { title: '${storyName}/Examples' }`
-`Component.tests.stories.js`
-		`export default { title: '${storyName}/Backyard/Tests' }`
-`Component.backyard.stories.js;`
-	probably:
-	`export default { title: '${storyName}/Backyard/Sandbox' }`
+Each "folder" in the main Storybook navigation is represented by a single `.stories.js` file in the component's `/stories` directory.  This is an unfortunate limitation of the Storybook [CSF](https://storybook.js.org/docs/react/api/csf) type stories.
 
-Each story should be in its own file, in the `stores/Examples` folder
+By default, the stories will be added automatically in alphabetic order, but because there is a deliberate order we want to maintain for the first level of component stories, the [main config file](https://github.com/acl-services/paprika/blob/35c25ee56128e75d65815e6bd4b329f28721539b/.storybook/main.js#L8-L11) will attempt to load each component's `.stories.js` files in that prescribed order – but this relies on strict naming conventions.
 
-styles - `Component.stories.styles.js` (Button)
+- `MyComponent.stories.mdx`
+  - Docs page
+- `MyComponent.stories.js`
+  - Showcase
+  - Variations
+- `MyComponent.examples.stories.js`
+  - All Examples stories
+- `MyComponent.tests.stories.js`
+  - Test stories – usually Screener and sometimes Cypress
+  - Should always be included in the Backyard folder via default export:
+    ```js
+    export default { title: '${storyName}/Backyard/Tests' }
+    ```
 
-helpers - `Component.stories.helpers.js` (Sortable)
-	- but shared code is usually best to copy/paste (depends if it helps/distracts with understanding)
-	- probably can use a `styles.js` instead, or a common helper
+Additional `.stories.js` files can also be added and their stories will be included, alphabetically, after the stories in the above files.
+
+Each story should be in its own individual file, in the `/stories/Examples` directory.  Showcase, Variations, test stories, etc, can all go in that same `Examples` directory.
+
+#### Common code 
+Since extracting shared code from a story can make it harder for the reader to quickly understand an example, it's usually best to copy/paste shared code in Storybook stories, but in some cases the shared code does not help explain the example and just adds clutter making it harder to focus on the important details. In these cases, it's reasonable to put this code in a separate file that can be imported by several stories.
+
+Most of the time it's styling that is not important to the example and is useful to extract to a `MyComponent.stories.stylers.js` file, like for the [Button](https://github.com/acl-services/paprika/blob/master/packages/Button/stories/Button.stories.styles.js). When it's not styling, the code can be kept in `MyComponent.stories.helpers.js`, like the [Sortable](https://github.com/acl-services/paprika/blob/master/packages/Sortable/stories/Sortable.stories.helpers.js).
 
 
 ### Common Helpers
