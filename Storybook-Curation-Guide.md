@@ -23,12 +23,25 @@
   - If it does _not_ use composition it may utilize the `<ExampleStory>` helper to include a "Source" link in the header
   - It may be useful to reuse this story in `Backyard/Tests/Screener` for regression coverage with Screener
 
-- **Examples** stories - recipes, use cases, sample code, best practices, 
-	- Use <ExampleStory> component in `.stories.js` with `component` and `fileName` props to include a "source" link to GitHub
-	- use <StoryHeading> and `common.styles` helpers
+- **Examples** stories
+  - There should _usually_ be some Examples stories that can demonstrate more complex use cases than in the README or Docs page
+  - They may also be used to illustrate best practices and offer helpful "recipes"
+  - Each Example story must be isolated in its own `js` file, in the `/stories/Examples` folder
+  - They must use the `<ExampleStory>` helper:
+    - Not in the individual `js` files, but in `*.examples.stories.js`
+    - With `component` and `fileName` props required to include a "source" link to the GitHub source in the header
+  - They should use `<StoryHeading>` and `common.styles` helpers where appropriate
 
-- **Backyard** - dev sandbox / edge cases, manual / cypress / screener tests, starling stories	
-	- cypress tests should only use test stories and utilize permalinks
+- **Backyard** 
+  - The Backyard folder is a catch-all for stories that the typical audience should not care about.
+  - May include:
+    - Cypress test stories
+    - Screener test stories
+    - Manual test stories 
+    - Edge cases
+    - Development sandbox
+    - Stories specifically for the [Starling Design System site](https://design.wegalvanize.com/)
+  - Cypress tests should **ONLY** use test stories and utilize permalinks (with an `id` attribute attached to the default export in `*.tests.stories.js`.
 
 
 ### Component Categories
