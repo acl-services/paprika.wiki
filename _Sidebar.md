@@ -2,25 +2,24 @@
 - [Motivation](Motivation)
 
 ### [Using Paprika](Using-Paprika)
-- [Intention](https://github.com/acl-services/paprika/wiki/Using-Paprika#intention)
-- [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
-- [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
-- [FAQ](https://github.com/acl-services/paprika/wiki/Using-Paprika#faq
-)
-
-### [Contributing Guidelines](Contributing-Guidelines)
-- [Getting Started](Getting-Started)
-- [Design Philosophy](Design-Philosophy)
-- [Development Workflow](Development-Workflow)
-- [Releases](Releases) ✨
-- _Submitting an Issue_ `WIP`
+- [Intention](Using-Paprika#intention)
+- [Getting Started](Using-Paprika#getting-started)
+- [Code Examples](Using-Paprika#code-examples)
+- [FAQ](Using-Paprika#faq)
 
 ### Best Practices
 - [**Coding Conventions**](Coding-Conventions)
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - _Testing_ `WIP`
+### [Contributing](Contributing-Guidelines)
+- [Getting Started](Getting-Started)
+- [Design Philosophy](Design-Philosophy)
+- [Development Workflow](Development-Workflow)
+- _Submitting an Issue_ `WIP`
+
+
 
 ### Guides
-- [Getting Started Using Paprika](Using-Paprika#getting-started)
+- [Releases](Releases) ✨
 - [Storybook Curation Guide](Storybook-Curation-Guide) ✨
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
