@@ -12,7 +12,7 @@
 - [Accessibility](https://design.wegalvanize.com/p/guidelines/accessibility#guidelines-for-developers-tab-3)
 - _Testing_ `WIP`
 
-### [Contributing](Contributing-Guidelines)
+### Contributing
 - [Getting Started](Getting-Started)
 - [Design Philosophy](Design-Philosophy)
 - [Development Workflow](Development-Workflow)
