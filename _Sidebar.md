@@ -1,7 +1,7 @@
 ## [Paprika Wiki](https://github.com/acl-services/paprika/wiki)
-- [Motivation](Motivation) ✨
+- [Motivation](Motivation)
 
-### [Using Paprika](Using-Paprika) ✨
+### [Using Paprika](Using-Paprika)
 - [Intention](https://github.com/acl-services/paprika/wiki/Using-Paprika#intention)
 - [Getting Started](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
 - [Code Examples](https://github.com/acl-services/paprika/wiki/Using-Paprika#code-examples)
@@ -20,5 +20,6 @@
 - _Testing_ `WIP`
 
 ### Guides
-- [Getting Started Using Paprika](https://github.com/acl-services/paprika/wiki/Using-Paprika#getting-started)
+- [Getting Started Using Paprika](Using-Paprika#getting-started)
+- [Storybook Curation](Storybook-Curation-Guide)
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
