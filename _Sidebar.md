@@ -12,7 +12,7 @@
 - [Getting Started](Getting-Started)
 - [Design Philosophy](Design-Philosophy)
 - [Development Workflow](Development-Workflow)
-- [Releases](Releases)
+- [Releases](Releases) ✨
 - _Submitting an Issue_ `WIP`
 
 ### Best Practices
@@ -22,5 +22,5 @@
 
 ### Guides
 - [Getting Started Using Paprika](Using-Paprika#getting-started)
-- [Storybook Curation Guide](Storybook-Curation-Guide)
+- [Storybook Curation Guide](Storybook-Curation-Guide) ✨
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
