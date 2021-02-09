@@ -165,5 +165,5 @@ There's a good chance this list is already out of date, but was current as of Ja
 - `<Icon>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Icon/stories)
 - `<L10n>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/L10n/stories)
 - `stylers` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Stylers/stories)
-- `tokens` [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/Tokens/README.md) (README only)
-- `helpers` [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/helpers/README.md)
+- `tokens` (README only) [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/Tokens/README.md)
+- `helpers` (README only) [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/helpers/README.md)
