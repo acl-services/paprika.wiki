@@ -110,8 +110,8 @@ Construction Zone 🚧
 
 ### Common Helpers
 
-**Story Parameters**<br>
-`storybook/assets/storyParameters.js`
+**Story Parameters** <br>
+`storyParameters.js` [source ↗️](https://github.com/acl-services/paprika/blob/master/.storybook/assets/storyParameters.js)
   - Using these shared story parameters allows consistent presentation of the storybook UI, like ensuring the addons panel is open when it is useful and closed when it is just in the way.
   - There are named exports for various "types" of story – these may be extended after importing to customize in specific instances (sometimes moving the addon panel from the right to the bottom makes more sense, depending on the component being showcased.
     - `storyParameters`
@@ -121,22 +121,27 @@ Construction Zone 🚧
     - `exampleStoryParameters`
     - `testStoryParameters`
 
-- `storybook/assets/common.styles.js`
-	- `<Story>`
-	- `<CenteredStory>`
-	- `<Rule>`
-	- `<Big>`
-	- `<Small>`
-	- `<Tagline>`
-	- `<Gap>` : `<Gap.Large>` / `<Gap.Small>` / `<Gap.Inline>`
-	- `repeat(num, fn)`
-	- `breaklines(num)`
+**Styling Helpers** <br>
+`common.styles.js` [source ↗️](https://github.com/acl-services/paprika/blob/master/.storybook/assets/styles/common.styles.js)
+  - This file exports a number of styled-components and functions that help limit the styling choices story authors need to make:
+    - `<Story>`
+    - `<CenteredStory>`
+    - `<Rule>`
+    - `<Big>`
+    - `<Small>`
+    - `<Tagline>`
+    - `<Gap>` / `<Gap.Large>` / `<Gap.Small>` / `<Gap.Inline>`
+    - `repeat(num, fn)`
+    - `breaklines(num)`
 	
-- `storybook/components`
-	- `<CodeViewer>`
-	- `<ExampleStory>`
-	- `<Resizer>`
-	- `<StoryHeading>`
+**Helper Components** <br>
+`components/` [source ↗️](https://github.com/acl-services/paprika/tree/master/.storybook/components)
+  - The difference between the styling components and these is a bit arbitrary, but in general these components are a bit more sophisticated. They have  props to make them more versatile instead of just some CSS encapsulated in a styled-component.
+    - `<CodeViewer>` – An inline, collapsible source code viewer for Showcase stories
+    - `<ExampleStory>` – A story wrapper to be used in index `*.stories.js` files that can include a tagline and a GitHub source link in the header
+    - `<Resizer>` – A container with a draggable handle to illsutrate how a component responds to different container sizes
+    - `<StoryHeading>` – A wrapper for the Paprika `<Header>` with limited levels (3) and some custom styling
+    - `<Blocks>` – New!
 
 
 ### Good Examples
