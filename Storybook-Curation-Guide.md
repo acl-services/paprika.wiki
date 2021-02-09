@@ -55,6 +55,7 @@ There is an established pattern now for component stories, with the goal of maki
     - Stories specifically for the [Starling Design System site](https://design.wegalvanize.com/)
   - Cypress tests should **ONLY** use test stories and utilize permalinks (with an `id` attribute attached to the default export in `*.tests.stories.js`.
 
+---
 
 ### Component Categories
 
@@ -72,6 +73,7 @@ import { getStoryUrlPrefix } from "storybook/storyTree";
 cy.visitStorybook(`${getStoryUrlPrefix("Popover")}--showcase`);
 ```
 
+---
 
 ### File System
 
@@ -101,10 +103,6 @@ Each story should be in its own individual file, in the `/stories/Examples` dire
 Since extracting shared code from a story can make it harder for the reader to quickly understand an example, it's usually best to copy/paste shared code in Storybook stories, but in some cases the shared code does not help explain the example and just adds clutter making it harder to focus on the important details. In these cases, it's reasonable to put this code in a separate file that can be imported by several stories.
 
 Most of the time it's styling that is not important to the example and is useful to extract to a `MyComponent.stories.stylers.js` file, like for the [Button](https://github.com/acl-services/paprika/blob/master/packages/Button/stories/Button.stories.styles.js). When it's not styling, the code can be kept in `MyComponent.stories.helpers.js`, like the [Sortable](https://github.com/acl-services/paprika/blob/master/packages/Sortable/stories/Sortable.stories.helpers.js).
-
----
-
-Construction Zone 🚧
 
 ---
 
@@ -143,26 +141,29 @@ Construction Zone 🚧
     - `<StoryHeading>` – A wrapper for the Paprika `<Header>` with limited levels (3) and some custom styling
     - `<Blocks>` – New!
 
+---
 
 ### Good Examples
 
-The following can serve as a reference when creating new stories.  There's a good chance this list is already out of date, but was up-to-date Jan 14, 2021.
+The following can serve as a reference when creating new stories.  
 
-#### Small
-- Heading
-- RawButton
-- Button
-- Toast
-- ResizeDetector
+There's a good chance this list is already out of date, but was current as of Jan 14, 2021.
 
-#### Medium
-- Popover
-- FormElement
-- Panel
+#### Simple components
+- `<Heading>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Heading/stories)
+- `<RawButton>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/RawButton/stories)
+- `<Button>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Button/stories)
+- `<Toast>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Toast/stories)
+- `<ResizeDetector>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/ResizeDetector/stories)
 
-#### Weirdos
-- Icon
-- L10n
-- helpers
-- stylers
-- tokens
+#### More complex components
+- `<Popover>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Popover/stories)
+- `<FormElement>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/FormElement/stories)
+- `<Panel>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Panel/stories)
+
+#### Unique components
+- `<Icon>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Icon/stories)
+- `<L10n>` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/L10n/stories)
+- `stylers` [source ↗️](https://github.com/acl-services/paprika/tree/master/packages/Stylers/stories)
+- `tokens` [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/Tokens/README.md) (README only)
+- `helpers` [source ↗️](https://github.com/acl-services/paprika/blob/master/packages/helpers/README.md)
