@@ -25,7 +25,7 @@ There is a [GitHub Action](https://github.com/apps/changeset-bot) (a bot) runnin
     1. runs `yarn changeset pre enter next` (enters "pre-release" mode, where versions are appended with `next`)
     2. runs `yarn changeset version` (which reads `/.changeset/*.md` and for each changed package: updates the version in package.json, updates its changelog.md)
     3. runs `git add .` and `git commit`
-    4. runs `yarn changeset publish` (which publishes changed packages to npmjs.org, deletes `/.changeset/*.md`)
+    4. runs `yarn changeset publish` (which publishes changed packages to npmjs.org, creates/modifies `/.changeset/pre.json`)
     5. pushes the changes to master
   
 If any changes are merged to master while step 2 or 3 is in progress, step 5 will fail.  A Paprika administrator would need to pull the latest master and manually do the steps above in order to do a release.
