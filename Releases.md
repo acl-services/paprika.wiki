@@ -82,6 +82,7 @@ When you run `yarn install`, all dependencies are installed in the _root_ `node_
 3. Then run `yarn changeset publish` which:
 - publishes to npmjs.org
 - deletes `/.changesets`
-You should then commit these changes (so the updated versions and changelogs are merged).
+
+4. You should then commit these changes (so the updated versions and changelogs are merged).
 
 
