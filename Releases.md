@@ -1,5 +1,3 @@
-# Releasing
-
 _Note that the terms `publish` and `release` can be used interchangeably._
 
 ### What contributors have to do:
