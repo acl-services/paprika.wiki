@@ -9,6 +9,8 @@ This generates a new file (`/.changeset/some-random-name.md`) that contains the 
 
 The file should be committed and pushed.
 
+Note: if you want to leave different messages on multiple packages you have changed, you can run `yarn changeset` multiple times, and create multiple changeset files. For example, in your PR, both package A and B need a bump, you can run `yarn changeset` first and mark package A as a major/minor/patch bump, and write the message for package A only. Then run `yarn changeset` again and mark package B as a major/minor/patch bump, and write the message for package B. In the end, commit and push both changeset generated files. 
+
 ### What PR reviewers have to do:
 
 Reviewers should confirm the author ran `yarn changeset` -- that is, the PR includes `/.changeset/some-random-name.md`.
