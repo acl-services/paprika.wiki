@@ -13,7 +13,7 @@ The file should be committed and pushed.
 
 Reviewers should confirm the author ran `yarn changeset` -- that is, the PR includes `/.changeset/some-random-name.md`.
 
-If it does not exist, there is a "Github Action" bot [https://github.com/apps/changeset-bot] running on the Paprika repo that looks for this file.  The bot will add a message to the PR with a link that generates such a file. The reviewer should click the link, confirm the scope (patch/minor/major) and create the file.
+There is a [GitHub Action](https://github.com/apps/changeset-bot) (a bot) running on the Paprika repo that looks for this file.  The bot will add a comment within the PR indicating if this file exists.  If the file does not exist, it includes a link to generate the file. The reviewer should click the link, confirm the scope (patch/minor/major) and create the file.
 
 
 
