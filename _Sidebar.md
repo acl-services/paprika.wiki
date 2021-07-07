@@ -23,3 +23,4 @@
 - [Storybook Curation Guide](Storybook-Curation-Guide) ✨
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
 - [Deprecating a Component](Deprecating-a-Component)
+- [Renaming a Component](Renaming-a-Component)
