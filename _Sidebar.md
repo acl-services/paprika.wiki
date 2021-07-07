@@ -22,4 +22,4 @@
 - [Releases](Releases) ✨
 - [Storybook Curation Guide](Storybook-Curation-Guide) ✨
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
-- [Deprecating a Component](https://github.com/acl-services/paprika/wiki/Deprecating-a-Component)
+- [Deprecating a Component](Deprecating-a-Component)
