@@ -27,7 +27,7 @@ Paprika is the **React component library** for the generic UI components of Galv
 - [Releases](Releases) ✨
 - [Storybook Curation Guide](Storybook-Curation-Guide) ✨
 - [Migrating Components (from ACL UI)](Migrating-Components-(from-ACL-UI))
-- [Deprecating a Component](Deprecating a Component)
+- [Deprecating a Component](Deprecating-a-Component)
 
 ---
 
