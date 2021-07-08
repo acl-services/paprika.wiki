@@ -8,5 +8,6 @@ First update npmjs.org:
 Once the release is done, clean up:
 
 1. If any other paprika components use the old package, replace those instances.
-2. Delete the package from the codebase.
-3. Run `npm deprecate @paprika/oldpackage "Moved to @paprika/newpackage"`
+2. Remove the component from .storybook/storyTree.js
+3. Delete the package from the codebase.
+4. Run `npm deprecate @paprika/oldpackage "Moved to @paprika/newpackage"`
